@@ -1,0 +1,24 @@
+{
+  "name": "umbral-nexus",
+  "private": true,
+  "version": "0.1.0",
+  "description": "UMBRAL NEXUS — Crónicas de la Fractura: Videojuego 3D de acción-supervivencia en mundo abierto con Jolt Physics y Three.js",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@types/three": "0.188.0",
+    "jolt-physics": "1.1.2",
+    "three": "0.188.0"
+  },
+  "devDependencies": {
+    "typescript": "7.1.2",
+    "vite": "8.4.6",
+    "vitest": "5.1.2"
+  }
+}
